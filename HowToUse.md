@@ -69,7 +69,7 @@ You can change the settings of the pager, by use the PagerOptions object.
 
 ```
 
-For the full list of all the parameters of PagerOptions, [check here](PagerOptions.md).
+For the full list of all the parameters of PagerOptions, [check here](PagerOptions).
 
 To change the order of the items of the pager. You only need to change the parameter ItemShowOrder
 
@@ -82,6 +82,6 @@ To change the order of the items of the pager. You only need to change the param
 
 ```
 
-For more information about the ItemShow items and examples, [check here](ItemShowOrder.md).
+For more information about the ItemShow items and examples, [check here](ItemShowOrder).
 
-To change the text of the pager, [check here](Language.md).
+To change the text of the pager, [check here](Language).
