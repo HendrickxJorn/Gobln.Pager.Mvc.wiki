@@ -1,7 +1,14 @@
 #Versions
 
+## 1.1.1
+- Update DescriptionFor(). Will fist look at DescriptionAttribute, when not found will look at DisplayAttribute for description.
+
+## 1.1.0
+- Upgrade to Gobln.pager V1.1.0
+- Add Core 3.0
+
 ## 1.0.2
-- upgrade to Gobln.pager V1.0.3
+- Upgrade to Gobln.pager V1.0.3
 - Add ItemShow.PagesItemsRange
 - Core 2.0: Add DisplayNameFor
 - Core 2.0: Add DescriptionFor
