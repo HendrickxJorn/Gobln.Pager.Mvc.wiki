@@ -1,5 +1,9 @@
 #Versions
 
+## 1.1.2
+- Add DisplayNameFor and  DescriptionFor for PagedList
+- Switched icon for Next and Last
+
 ## 1.1.1
 - Update DescriptionFor(). Will fist look at DescriptionAttribute, when not found will look at DisplayAttribute for description.
 
